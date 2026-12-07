@@ -1,0 +1,20 @@
+# Dependencies of each repro
+node_modules/
+
+# Build output at the top of a repro folder.
+# The patterns start at the repro folder, because folder 06 keeps source files
+# in src/build, src/out and src/dist.
+/*/dist/
+/*/dist-*/
+/*/build/
+/*/out/
+
+# Files that a repro script generates
+/*/src/generated/
+/01-rspack-binary-asset-corruption/src/photo.jpg
+/01-rspack-binary-asset-corruption/tmpcheck/
+/04-check-output-truncated-on-pipe/*.txt
+
+# Logs and OS files
+*.log
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "name": "repro-02-false-props-read-errors",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@ark/aot": "3.0.4",
+    "arktype": "3.0.4"
+  }
+}

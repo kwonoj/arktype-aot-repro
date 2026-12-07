@@ -1,0 +1,16 @@
+{
+  "name": "repro-01-rspack-binary-asset-corruption",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs rsbuild",
+    "repro:rspack": "node repro.mjs rspack"
+  },
+  "dependencies": {
+    "@ark/aot": "3.0.4",
+    "@rsbuild/core": "2.3.2",
+    "@rspack/core": "2.3.2",
+    "arktype": "3.0.4"
+  }
+}

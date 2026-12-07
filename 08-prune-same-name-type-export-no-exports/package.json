@@ -1,0 +1,15 @@
+{
+  "name": "repro-08-prune-same-name-type-export-no-exports",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@ark/aot": "3.0.4",
+    "@rsbuild/core": "2.3.2",
+    "@rspack/core": "2.3.2",
+    "arktype": "3.0.4"
+  }
+}
